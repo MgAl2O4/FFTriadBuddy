@@ -443,5 +443,9 @@
   <card id="441" rarity="1" type="0" up="2" lt="5" dn="3" rt="7" sort="426" group="0" />
   <card id="442" rarity="1" type="0" up="7" lt="2" dn="6" rt="2" sort="427" group="0" />
   <card id="443" rarity="2" type="1" up="2" lt="7" dn="4" rt="8" sort="428" group="0" />
+  <card id="444" rarity="2" type="0" up="6" lt="5" dn="7" rt="4" sort="429" group="0" />
+  <card id="445" rarity="2" type="0" up="5" lt="7" dn="2" rt="8" sort="430" group="0" />
+  <card id="446" rarity="3" type="0" up="8" lt="6" dn="8" rt="6" sort="431" group="0" />
+  <card id="447" rarity="3" type="2" up="5" lt="6" dn="7" rt="9" sort="432" group="0" />
   <card id="444" rarity="3" type="0" up="7" lt="4" dn="7" rt="9" sort="9999" group="0" />
 </root>
